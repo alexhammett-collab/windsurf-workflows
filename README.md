@@ -16,13 +16,13 @@ Copy any workflow file into your project's `.windsurf/workflows/` directory:
 # From your project root
 mkdir -p .windsurf/workflows
 curl -o .windsurf/workflows/SendtoDevin.md \
-  https://raw.githubusercontent.com/alexhammett/windsurf-workflows/main/workflows/SendtoDevin.md
+  https://raw.githubusercontent.com/alexhammett-collab/windsurf-workflows/main/workflows/SendtoDevin.md
 ```
 
 Or clone the whole repo and copy what you need:
 
 ```bash
-git clone https://github.com/alexhammett/windsurf-workflows.git
+git clone https://github.com/alexhammett-collab/windsurf-workflows.git
 cp windsurf-workflows/workflows/SendtoDevin.md /path/to/your-project/.windsurf/workflows/
 ```
 
